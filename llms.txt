@@ -1,0 +1,14 @@
+# mailkit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [mailkit](https://docs.rs/mailkit): v?, 
+
+## Docs
+
+- [mailkit site](https://mailkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/mailkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
