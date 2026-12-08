@@ -1,10 +1,10 @@
 # mailkit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Email delivery for Rust: SMTP, Resend, AWS SES, SendGrid, and Postmark. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [mailkit](https://docs.rs/mailkit): v?, 
+- [mailkit](https://docs.rs/mailkit): v1.0.0, Email delivery for Rust: SMTP, Resend, AWS SES, SendGrid, and Postmark
 
 ## Docs
 
